@@ -2266,3 +2266,16 @@ A person (gender-neutral, healthy appearance) mindfully assembling a "Swish" sna
 🖼️ [BODY PROMPT 3]
 A beautifully arranged "Swish" snack plate on a wooden table, surrounded by ingredients like a bowl of mixed nuts, a glass of infused water with cucumber and mint, and a small cutting board with sliced fruits. The overall scene conveys a sense of calm, natural abundance, and healthy living.
 ------------------------------------------------------------
+
+[2026-11-29 13:56:43] **'웰니스 과도한 최적화' 시대, 데이터 강박에서 벗어나 '진정한 즐거움' 찾는 법 (2026년)**
+📸 [THUMBNAIL PROMPT]
+A serene, minimalist image featuring a person meditating in a sunlit, modern wellness space, surrounded by subtle, aesthetically pleasing tech devices that are turned off or out of focus. The overall mood is calm, balanced, and free from digital clutter, emphasizing inner peace over external metrics. Soft, natural light highlights the peaceful expression.
+🖼️ [BODY PROMPT 1]
+A person looking stressed, staring at multiple glowing screens displaying complex health data (heart rate, sleep cycles, calorie counts) in a dark room. The screens cast an anxious glow on their face, symbolizing data overload and stress.
+🖼️ [BODY PROMPT 2]
+A person gently touching their stomach, eyes closed, in a peaceful, natural setting. Soft sunlight illuminates their face, conveying a sense of deep connection with their body and inner sensations, free from external distractions.
+🖼️ [BODY PROMPT 3]
+A close-up shot of hands gently tending to a small potted plant, with rich, dark soil visible. The hands are clean and relaxed, suggesting a connection to nature and a mindful, tactile experience. Soft, natural light highlights the texture of the soil and leaves.
+🖼️ [BODY PROMPT 4]
+A vibrant, abstract representation of interconnectedness and balance. Flowing lines and soft, glowing colors symbolize the harmony between mind, body, and spirit, moving away from rigid, data-driven structures. The overall impression is fluid, organic, and uplifting.
+------------------------------------------------------------
