@@ -2310,3 +2310,14 @@ A sophisticated 3D virtual graphic or holographic chart depicting various enviro
 🖼️ [BODY PROMPT 4]
 A diverse team of professionals (men and women of various ethnicities) actively collaborating around an interactive holographic display in a vibrant, modern office. The space feels airy, well-lit, and dynamic, reflecting a positive and productive work environment enabled by advanced environmental control.
 ------------------------------------------------------------
+
+[2026-11-29 13:53:41] AI 기반 거시 트렌드 예측 및 시나리오 플래닝: 2026년, 불확실성 시대의 전략적 의사결정 가속화
+📸 [THUMBNAIL PROMPT]
+A futuristic, high-tech boardroom with a holographic display showing complex macro-economic data visualizations and intricate scenario trees. A diverse team of executives, both human and AI agents (subtly integrated as sophisticated digital interfaces), are collaboratively analyzing the projections. The overall aesthetic is sleek, professional, and forward-thinking, emphasizing strategic foresight and accelerated decision-making.
+🖼️ [BODY PROMPT 1]
+A dynamic, multi-screen dashboard displaying various AI-generated future scenarios. Each screen shows different macro-economic indicators, geopolitical shifts, and market responses. One screen highlights a "best-case" scenario with green upward trends, another a "worst-case" with red downward trends, and a third a "most likely" scenario. The interface is intuitive and visually rich, allowing a strategist to quickly grasp complex interdependencies.
+🖼️ [BODY PROMPT 2]
+A diverse group of professionals (some in business attire, some in more casual tech wear) gathered around a large, interactive table displaying a complex strategic roadmap. AI-generated insights and recommendations are overlaid on the roadmap, guiding their discussion. The atmosphere is one of focused collaboration and informed decision-making, with a sense of urgency and innovation.
+🖼️ [BODY PROMPT 3]
+A visionary depiction of a smart worker in 2026, seamlessly collaborating with an AI. The worker is looking confidently at a complex, evolving projection on a transparent screen, while an AI assistant (represented by a glowing, subtle interface or a sophisticated holographic avatar) provides real-time data and insights. The background shows a dynamic, adaptable workspace, symbolizing agility and future-readiness.
+------------------------------------------------------------
