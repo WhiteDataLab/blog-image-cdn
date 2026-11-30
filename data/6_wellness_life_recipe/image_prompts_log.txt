@@ -2279,3 +2279,16 @@ A close-up shot of hands gently tending to a small potted plant, with rich, dark
 🖼️ [BODY PROMPT 4]
 A vibrant, abstract representation of interconnectedness and balance. Flowing lines and soft, glowing colors symbolize the harmony between mind, body, and spirit, moving away from rigid, data-driven structures. The overall impression is fluid, organic, and uplifting.
 ------------------------------------------------------------
+
+[2026-11-30 14:32:44] 2026년, 잠의 질을 바꾸는 '자연 유래 소재': 숙면을 위한 친환경 침실 디자인 가이드
+📸 [THUMBNAIL PROMPT]
+A serene, minimalist bedroom bathed in soft, natural morning light. The bed features luxurious, organic linen bedding in muted tones. Large, leafy green plants are strategically placed, enhancing the fresh, airy atmosphere. A wooden bedside table holds a simple ceramic lamp and a book. The overall impression is one of calm, purity, and natural elegance, with a focus on sustainable materials.
+🖼️ [BODY PROMPT 1]
+A close-up shot of a hand gently touching a stack of beautifully folded organic linen sheets and a soft, natural latex pillow. The textures are rich and inviting, emphasizing the comfort and purity of the materials. Sunlight streams in from a window in the background, highlighting dust motes in the air, suggesting clean, fresh air.
+🖼️ [BODY PROMPT 2]
+A beautifully arranged cluster of air-purifying houseplants (e.g., snake plant, peace lily, ZZ plant) in elegant ceramic pots, placed on a natural wood shelf in a bright bedroom. The plants look vibrant and healthy, contributing to a fresh and calming atmosphere.
+🖼️ [BODY PROMPT 3]
+A person is peacefully asleep on a bed made with natural, eco-friendly bedding. The bedroom is softly lit with warm, ambient light, and the overall impression is one of deep relaxation and tranquility. A subtle, serene expression on the sleeper's face.
+🖼️ [BODY PROMPT 4]
+A sophisticated infographic or 3D holographic chart illustrating the benefits of various natural bedding materials (e.g., organic cotton, natural latex, Tencel). Icons represent breathability, hypoallergenic properties, temperature regulation, and sustainability, with data points or percentages for impact.
+------------------------------------------------------------
