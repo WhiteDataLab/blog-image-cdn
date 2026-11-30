@@ -2321,3 +2321,16 @@ A diverse group of professionals (some in business attire, some in more casual t
 🖼️ [BODY PROMPT 3]
 A visionary depiction of a smart worker in 2026, seamlessly collaborating with an AI. The worker is looking confidently at a complex, evolving projection on a transparent screen, while an AI assistant (represented by a glowing, subtle interface or a sophisticated holographic avatar) provides real-time data and insights. The background shows a dynamic, adaptable workspace, symbolizing agility and future-readiness.
 ------------------------------------------------------------
+
+[2026-11-30 14:28:27] 블록체인 기반 '디지털 평판 시스템'으로 투명하고 공정한 인사 평가 혁신 전략
+📸 [THUMBNAIL PROMPT]
+A futuristic, glowing blockchain network subtly integrated into a professional office setting, with transparent digital screens displaying employee performance metrics and reputation scores, symbolizing transparency and fairness in HR. The overall aesthetic is clean, modern, and trustworthy.
+🖼️ [BODY PROMPT 1]
+A sleek, minimalist interface displaying a blockchain ledger with encrypted performance data blocks, symbolizing secure and tamper-proof record-keeping for HR evaluations. A subtle glow emanates from the data blocks, emphasizing transparency.
+🖼️ [BODY PROMPT 2]
+A diverse group of office workers, representing different departments, engaged in a collaborative workshop. They are using interactive whiteboards and digital tools to define evaluation criteria, symbolizing the importance of consensus and clear protocols in implementing a new HR system.
+🖼️ [BODY PROMPT 3]
+A professional business meeting in a modern conference room. On a large screen, a complex diagram illustrates a blockchain architecture integrated with HR modules, while a diverse team actively discusses strategies. This represents the collaboration with technology partners and experts.
+🖼️ [BODY PROMPT 4]
+A stylized digital representation of a growing tree, with its roots forming a blockchain network. Leaves on the tree represent individual employees, each with a subtle glow indicating their digital reputation. This symbolizes growth, trust, and a thriving organizational culture powered by blockchain in HR.
+------------------------------------------------------------
