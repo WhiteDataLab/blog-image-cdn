@@ -2296,3 +2296,16 @@ A close-up shot of a person's hands expertly refining an AI-generated digital ar
 🖼️ [BODY PROMPT 3]
 A stylized infographic showing a clear, flowing pipeline transforming raw ideas and experiences (represented by lightbulb and open book icons) into various digital products like e-books, online courses, and consulting sessions, with revenue symbols flowing out. The design is clean and modern.
 ------------------------------------------------------------
+
+[2026-12-01 22:24:55] 2026년 디지털 노마드를 위한 국경 없는 자산 관리: 다국적 세금 전략부터 글로벌 분산 투자까지
+📸 [THUMBNAIL PROMPT]
+A sleek, minimalist desk setup with a laptop displaying global market charts, a passport, a world map hologram, and a cup of coffee, set against a backdrop of a serene beach or mountain landscape at sunrise. The overall mood is aspirational and technologically advanced, symbolizing freedom and global financial management.
+🖼️ [BODY PROMPT 1]
+A diverse group of young, professional digital nomads from various ethnic backgrounds, each working on their laptops in different scenic locations around the world (e.g., a cafe in Paris, a beach in Bali, a co-working space in Lisbon). They are smiling and appear productive, symbolizing global connectivity and freedom.
+🖼️ [BODY PROMPT 2]
+A futuristic holographic world map displaying interconnected financial data points, stock market trends, and currency exchange rates. Various digital assets and traditional investment symbols are overlaid, illustrating a truly global and diversified investment portfolio.
+🖼️ [BODY PROMPT 3]
+A person (digital nomad) is having a video call with a financial advisor, who is displaying a complex but clearly organized global investment portfolio on a large screen. The advisor looks professional and reassuring, while the nomad is in a comfortable, modern co-working space.
+🖼️ [BODY PROMPT 4]
+A close-up shot of a smartphone screen displaying a sophisticated financial management app. The app shows various accounts in different currencies, investment portfolio performance, and a budget tracker, all with a clean, user-friendly interface.
+------------------------------------------------------------
